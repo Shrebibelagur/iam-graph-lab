@@ -1,0 +1,13 @@
+@'
+# Secrets
+*.env
+secrets.json
+*client_secret*
+
+# Reports contain user data
+reports/
+
+# OS noise
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Path .gitignore -Encoding UTF8
